@@ -1,0 +1,1 @@
+`(c) 2017 Bruel & Kjaer EMS`
