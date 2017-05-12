@@ -1,1 +1,1 @@
-(c) 2017 Bruel & Kjaer EMS
+(c) 2017 Bruel & Kjær EMS
